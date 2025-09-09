@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="400" height="400" viewBox="-3.6 -3.6 7.2 7.2">
+  <style>
+    /* Keep strokes constant even when geometry is scaled */
+    path, circle { vector-effect: non-scaling-stroke; }
+  </style>
+
+  <g transform="scale(2) rotate(-23.4 0 0)" fill="none" stroke="black" stroke-width="6">
+    <!-- Blue sphere background -->
+    <circle r="1" fill="#95BAFF"/>
+
+    <g id="grid">
+      <path d="M0 1A1 1 0 0 1 0-1">
+        <animateTransform attributeName="transform" type="scale" dur="10s"
+          values="1 1; -1 1" repeatCount="indefinite"
+          calcMode="spline" keySplines="0.64 0 0.36 1"/>
+      </path>
+      <path d="M0 1A1 1 0 0 1 0-1">
+        <animateTransform attributeName="transform" type="scale" begin="-1.0s" dur="10s"
+          values="1 1; -1 1" repeatCount="indefinite"
+          calcMode="spline" keySplines="0.64 0 0.36 1"/>
+      </path>
+      <path d="M0 1A1 1 0 0 1 0-1">
+        <animateTransform attributeName="transform" type="scale" begin="-2.0s" dur="10s"
+          values="1 1; -1 1" repeatCount="indefinite"
+          calcMode="spline" keySplines="0.64 0 0.36 1"/>
+      </path>
+      <path d="M0 1A1 1 0 0 1 0-1">
+        <animateTransform attributeName="transform" type="scale" begin="-3.0s" dur="10s"
+          values="1 1; -1 1" repeatCount="indefinite"
+          calcMode="spline" keySplines="0.64 0 0.36 1"/>
+      </path>
+      <path d="M0 1A1 1 0 0 1 0-1">
+        <animateTransform attributeName="transform" type="scale" begin="-4.0s" dur="10s"
+          values="1 1; -1 1" repeatCount="indefinite"
+          calcMode="spline" keySplines="0.64 0 0.36 1"/>
+      </path>
+      <path d="M0 1A1 1 0 0 1 0-1">
+        <animateTransform attributeName="transform" type="scale" begin="-5.0s" dur="10s"
+          values="1 1; -1 1" repeatCount="indefinite"
+          calcMode="spline" keySplines="0.64 0 0.36 1"/>
+      </path>
+      <path d="M0 1A1 1 0 0 1 0-1">
+        <animateTransform attributeName="transform" type="scale" begin="-6.0s" dur="10s"
+          values="1 1; -1 1" repeatCount="indefinite"
+          calcMode="spline" keySplines="0.64 0 0.36 1"/>
+      </path>
+      <path d="M0 1A1 1 0 0 1 0-1">
+        <animateTransform attributeName="transform" type="scale" begin="-7.0s" dur="10s"
+          values="1 1; -1 1" repeatCount="indefinite"
+          calcMode="spline" keySplines="0.64 0 0.36 1"/>
+      </path>
+      <path d="M0 1A1 1 0 0 1 0-1">
+        <animateTransform attributeName="transform" type="scale" begin="-8.0s" dur="10s"
+          values="1 1; -1 1" repeatCount="indefinite"
+          calcMode="spline" keySplines="0.64 0 0.36 1"/>
+      </path>
+      <path d="M0 1A1 1 0 0 1 0-1">
+        <animateTransform attributeName="transform" type="scale" begin="-9.0s" dur="10s"
+          values="1 1; -1 1" repeatCount="indefinite"
+          calcMode="spline" keySplines="0.64 0 0.36 1"/>
+      </path>
+    </g>
+
+    <!-- Second set rotated 90° -->
+    <use xlink:href="#grid" transform="rotate(90)"/>
+  </g>
+</svg>

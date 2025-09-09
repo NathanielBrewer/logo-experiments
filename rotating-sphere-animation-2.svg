@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="512" height="512" viewBox="-120 -120 240 240">
+  <title>tilt-a-sphere</title>
+  <desc>Inkscape-friendly size; animated meridians with 23.4° axial tilt.</desc>
+
+  <!-- Optional: keep stroke thickness stable even if you scale the SVG later -->
+  <style>
+    circle, path { vector-effect: non-scaling-stroke; }
+  </style>
+
+  <!-- Blue sphere background -->
+  <circle id="sphere-surface" cx="0" cy="0" r="100" fill="#95BAFF" stroke="black" stroke-width="4"/>
+
+  <!-- Tilt everything by Earth's obliquity around the sphere center -->
+  <g transform="rotate(-23.4 0 0)" fill="none" stroke="black" stroke-width="4">
+
+    <!-- One “grid” of meridians made from a repeated arc that flips left/right -->
+    <g id="grid">
+      <!-- Each path draws a semi-circle from north to south; scale X flips it to the other side over time -->
+      <path d="M0 100 A100 100 0 0 1 0 -100">
+        <animateTransform attributeName="transform" type="scale"
+          dur="10s" values="1 1; -1 1" repeatCount="indefinite"
+          calcMode="spline" keySplines="0.64 0 0.36 1"/>
+      </path>
+      <path d="M0 100 A100 100 0 0 1 0 -100">
+        <animateTransform attributeName="transform" type="scale" begin="-1s"
+          dur="10s" values="1 1; -1 1" repeatCount="indefinite"
+          calcMode="spline" keySplines="0.64 0 0.36 1"/>
+      </path>
+      <path d="M0 100 A100 100 0 0 1 0 -100">
+        <animateTransform attributeName="transform" type="scale" begin="-2s"
+          dur="10s" values="1 1; -1 1" repeatCount="indefinite"
+          calcMode="spline" keySplines="0.64 0 0.36 1"/>
+      </path>
+      <path d="M0 100 A100 100 0 0 1 0 -100">
+        <animateTransform attributeName="transform" type="scale" begin="-3s"
+          dur="10s" values="1 1; -1 1" repeatCount="indefinite"
+          calcMode="spline" keySplines="0.64 0 0.36 1"/>
+      </path>
+      <path d="M0 100 A100 100 0 0 1 0 -100">
+        <animateTransform attributeName="transform" type="scale" begin="-4s"
+          dur="10s" values="1 1; -1 1" repeatCount="indefinite"
+          calcMode="spline" keySplines="0.64 0 0.36 1"/>
+      </path>
+      <path d="M0 100 A100 100 0 0 1 0 -100">
+        <animateTransform attributeName="transform" type="scale" begin="-5s"
+          dur="10s" values="1 1; -1 1" repeatCount="indefinite"
+          calcMode="spline" keySplines="0.64 0 0.36 1"/>
+      </path>
+      <path d="M0 100 A100 100 0 0 1 0 -100">
+        <animateTransform attributeName="transform" type="scale" begin="-6s"
+          dur="10s" values="1 1; -1 1" repeatCount="indefinite"
+          calcMode="spline" keySplines="0.64 0 0.36 1"/>
+      </path>
+      <path d="M0 100 A100 100 0 0 1 0 -100">
+        <animateTransform attributeName="transform" type="scale" begin="-7s"
+          dur="10s" values="1 1; -1 1" repeatCount="indefinite"
+          calcMode="spline" keySplines="0.64 0 0.36 1"/>
+      </path>
+      <path d="M0 100 A100 100 0 0 1 0 -100">
+        <animateTransform attributeName="transform" type="scale" begin="-8s"
+          dur="10s" values="1 1; -1 1" repeatCount="indefinite"
+          calcMode="spline" keySplines="0.64 0 0.36 1"/>
+      </path>
+      <path d="M0 100 A100 100 0 0 1 0 -100">
+        <animateTransform attributeName="transform" type="scale" begin="-9s"
+          dur="10s" values="1 1; -1 1" repeatCount="indefinite"
+          calcMode="spline" keySplines="0.64 0 0.36 1"/>
+      </path>
+    </g>
+
+    <!-- Second grid rotated 90° (latitudes/meridians orthogonal set) -->
+    <use xlink:href="#grid" transform="rotate(90)"/>
+  </g>
+</svg>
